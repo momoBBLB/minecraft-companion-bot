@@ -1,0 +1,10 @@
+{
+  "auth": "offline",
+  "host": "localhost",
+  "owner": "你的Minecraft帳號名稱",
+  "port": 25565,
+  "username": "MaomaoBot",
+  "version": "1.21.1",
+  "reconnect": true,
+  "autoEat": true
+}
